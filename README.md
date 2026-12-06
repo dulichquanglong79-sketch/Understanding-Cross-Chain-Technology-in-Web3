@@ -40,3 +40,20 @@ Expands access to decentralized applications.
 Supports cross-chain asset transfers.
 
 Encourages innovation across Web3 networks.
+6. Risks of Cross-Chain Bridges
+
+Cross-chain bridges may introduce additional security risks.
+
+Some common risks include:
+
+Smart contract vulnerabilities.
+
+Bridge protocol exploits.
+
+Validator or relayer failures.
+
+Incorrect network selection.
+
+Phishing websites and fraudulent bridges.
+
+Users should always verify official bridge websites and carefully review transactions.
