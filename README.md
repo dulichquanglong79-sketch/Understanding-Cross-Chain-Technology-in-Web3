@@ -4,3 +4,8 @@
 Cross-chain technology allows different blockchain networks to communicate and interact with each other.
 
 It helps users and applications transfer information and digital assets between separate blockchain ecosystems.
+2. Why Is Cross-Chain Technology Important?
+
+Different blockchain networks have their own features, communities, and applications.
+
+Cross-chain technology helps connect these networks and creates a more integrated Web3 ecosystem.
