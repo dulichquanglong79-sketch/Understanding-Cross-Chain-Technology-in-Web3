@@ -9,3 +9,8 @@ It helps users and applications transfer information and digital assets between 
 Different blockchain networks have their own features, communities, and applications.
 
 Cross-chain technology helps connect these networks and creates a more integrated Web3 ecosystem.
+3. What Is a Blockchain Bridge?
+
+A blockchain bridge is a technology that enables users to move digital assets or information between different blockchain networks.
+
+For example, users can use supported bridges to transfer assets between Ethereum and Base.
