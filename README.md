@@ -57,3 +57,8 @@ Incorrect network selection.
 Phishing websites and fraudulent bridges.
 
 Users should always verify official bridge websites and carefully review transactions.
+7. Cross-Chain Technology and Base
+
+Base is an Ethereum Layer 2 network that participates in the broader Ethereum ecosystem.
+
+Cross-chain technologies can help users move supported assets and interact with applications across different blockchain networks.
