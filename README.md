@@ -14,3 +14,18 @@ Cross-chain technology helps connect these networks and creates a more integrate
 A blockchain bridge is a technology that enables users to move digital assets or information between different blockchain networks.
 
 For example, users can use supported bridges to transfer assets between Ethereum and Base.
+4. How Do Cross-Chain Bridges Work?
+
+Cross-chain bridges use different mechanisms to transfer assets or messages between networks.
+
+Common mechanisms include:
+
+Lock and mint.
+
+Burn and mint.
+
+Liquidity-based transfers.
+
+Cross-chain messaging.
+
+The exact process depends on the bridge architecture.
